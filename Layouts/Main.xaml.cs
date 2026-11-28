@@ -20,9 +20,12 @@ namespace Pizza_Kanashevich.Layouts
     /// </summary>
     public partial class Main : Page
     {
-        public Main()
+        public MainWindow mainWindow;
+
+        public Main(MainWindow _mainWindow)
         {
             InitializeComponent();
+            mainWindow = _mainWindow;
         }
     }
 }
