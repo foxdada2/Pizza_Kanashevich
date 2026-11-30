@@ -68,16 +68,231 @@ namespace Pizza_Kanashevich.Layouts
             newDish.sizes.Add(newSize);
 
             dishs.Add(newDish);
+
+            newDish = new Dish();
+            newDish.img = "img-2";
+            newDish.name = "Пепперони";
+            newDish.description = "Классическая острая пицца с пикантной колбасой пепперони и тянущимся сыром";
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "томатный соус";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Моцарелла»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "колбаса «Пепперони»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "орегано";
+            newDish.ingredients.Add(newIngredient);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 23;
+            newSize.price = 444;
+            newSize.wes = 490;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 30;
+            newSize.price = 777;
+            newSize.wes = 540;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 40;
+            newSize.price = 1222;
+            newSize.wes = 710;
+            newDish.sizes.Add(newSize);
+
+            dishs.Add(newDish);
+
+            newDish = new Dish();
+            newDish.img = "img-3";
+            newDish.name = "Маргарита";
+            newDish.description = "Традиционная неаполитанская пицца с сочными томатами, моцареллой и базиликом";
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "томатный соус";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Моцарелла»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "помидоры";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "свежий базилик";
+            newDish.ingredients.Add(newIngredient);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 23;
+            newSize.price = 355;
+            newSize.wes = 480;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 30;
+            newSize.price = 666;
+            newSize.wes = 530;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 40;
+            newSize.price = 1111;
+            newSize.wes = 690;
+            newDish.sizes.Add(newSize);
+
+            dishs.Add(newDish);
+
+            newDish = new Dish();
+            newDish.img = "img-4";
+            newDish.name = "Четыре сыра";
+            newDish.description = "Насыщенная сырная пицца на сливочной основе с сочетанием четырёх видов сыра";
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сливочный соус";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Моцарелла»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Пармезан»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Чеддер»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Дорблю»";
+            newDish.ingredients.Add(newIngredient);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 23;
+            newSize.price = 444;
+            newSize.wes = 510;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 30;
+            newSize.price = 888;
+            newSize.wes = 570;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 40;
+            newSize.price = 1323;
+            newSize.wes = 740;
+            newDish.sizes.Add(newSize);
+
+            dishs.Add(newDish);
+
+            newDish = new Dish();
+            newDish.img = "img-5";
+            newDish.name = "Гавайская";
+            newDish.description = "Нежная пицца с сочным куриным филе, сладкими ананасами и сливочным сыром";
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сливочный соус";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Моцарелла»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "куриное филе";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "ананасы";
+            newDish.ingredients.Add(newIngredient);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 23;
+            newSize.price = 444;
+            newSize.wes = 520;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 30;
+            newSize.price = 555;
+            newSize.wes = 580;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 40;
+            newSize.price = 1222;
+            newSize.wes = 750;
+            newDish.sizes.Add(newSize);
+
+            dishs.Add(newDish);
+
+
+            newDish = new Dish();
+            newDish.img = "img-6";
+            newDish.name = "Мясная";
+            newDish.description = "Сытная пицца с охотничьими колбасками, беконом, ветчиной и томатным соусом";
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "томатный соус";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "сыр «Моцарелла»";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "ветчина";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "бекон";
+            newDish.ingredients.Add(newIngredient);
+
+            newIngredient = new Dish.Ingredient();
+            newIngredient.name = "охотничьи колбаски";
+            newDish.ingredients.Add(newIngredient);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 23;
+            newSize.price = 480;
+            newSize.wes = 550;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 30;
+            newSize.price = 890;
+            newSize.wes = 610;
+            newDish.sizes.Add(newSize);
+
+            newSize = new Dish.Sizes();
+            newSize.size = 40;
+            newSize.price = 1390;
+            newSize.wes = 790;
+            newDish.sizes.Add(newSize);
+
+            dishs.Add(newDish);
             CreatePizza();
+
         }
         public void CreatePizza()
         {
-            for (int i = 0; i < dishs.Count; i++) // перебираем пиццы
+            for (int i = 0; i < dishs.Count; i++) 
             {
-                var bc = new BrushConverter(); // создаём конвертор цвета
+                var bc = new BrushConverter(); 
 
-                Grid global = new Grid(); // создаём элемент Grid
-                global.Height = 100; // указываем высоту
+                Grid global = new Grid(); 
+                global.Height = 100; 
                 global.Background = (Brush)bc.ConvertFrom("#FFECECEC"); // указываем цвет
                 if (i > 0) global.Margin = new Thickness(0, 10, 0, 0); // задаём отступы
 
@@ -252,46 +467,46 @@ namespace Pizza_Kanashevich.Layouts
                 count.VerticalAlignment = System.Windows.VerticalAlignment.Bottom; // устанавливаем привязку по вертикали
                 count.Margin = new Thickness(0, 0, 33.6f, 10); // устанавливаем отступы
                 count.TextWrapping = TextWrapping.Wrap; // выравниваем текст
-                count.HorizontalContentAlignment = System.Windows.HorizontalAlignment.Center; // выравниваем текст
-                count.Width = 65; // устанавливаем ширину
-                count.Height = 19; // устанавливаем высоту
-                count.Tag = i; // запоминаем id элемента в тег
-                global.Children.Add(count); // добавляем в элемент Grid
+                count.HorizontalContentAlignment = System.Windows.HorizontalAlignment.Center; 
+                count.Width = 65; 
+                count.Height = 19; 
+                count.Tag = i;
+                global.Children.Add(count); 
 
-                plus.Content = "+"; // устанавливаем текст
-                plus.HorizontalAlignment = System.Windows.HorizontalAlignment.Right; // устанавливаем привязку по горизонтали
-                plus.VerticalAlignment = System.Windows.VerticalAlignment.Bottom; // устанавливаем привязку по вертикали
-                plus.Margin = new Thickness(0, 0, 9.6f, 10); // устанавливаем отступы
-                plus.Width = 19; // устанавливаем ширину
-                plus.Tag = i; // запоминаем id элемента в тег
-                plus.Click += delegate // назначаем действие
+                plus.Content = "+";
+                plus.HorizontalAlignment = System.Windows.HorizontalAlignment.Right; 
+                plus.VerticalAlignment = System.Windows.VerticalAlignment.Bottom; 
+                plus.Margin = new Thickness(0, 0, 9.6f, 10); 
+                plus.Width = 19; 
+                plus.Tag = i; 
+                plus.Click += delegate 
                 {
-                    if (count.Text != "") // если текст не равен пустоте
+                    if (count.Text != "") 
                     {
-                        if (int.Parse(count.Text) < 15) // если кол-во заказанных пиц меньше 15
+                        if (int.Parse(count.Text) < 15) 
                         {
-                            count.Text = (int.Parse(count.Text) + 1).ToString(); // прибавляем
+                            count.Text = (int.Parse(count.Text) + 1).ToString(); 
 
-                            int id = int.Parse(plus.Tag.ToString()); // Преобразовываем ID
-                            dishs[id].sizes[dishs[id].activeSize].countOrder = int.Parse(count.Text); // уменьшаем кол-во заказанных блюд
+                            int id = int.Parse(plus.Tag.ToString()); 
+                            dishs[id].sizes[dishs[id].activeSize].countOrder = int.Parse(count.Text); 
                         }
                     }
                 };
-                global.Children.Add(plus); // добавляем в элемент Grid
+                global.Children.Add(plus); 
 
-                order.Content = "Выбрать"; // устанавливаем текст
-                order.HorizontalAlignment = System.Windows.HorizontalAlignment.Right; // устанавливаем привязку по горизонтали
-                order.VerticalAlignment = System.Windows.VerticalAlignment.Bottom; // устанавливаем привязку по вертикали
-                order.Margin = new Thickness(0, 0, 128, 13); // устанавливаем отступы
-                order.Tag = i; // запоминаем id элемента в тег
-                order.Click += delegate // назначаем действие
+                order.Content = "Выбрать"; 
+                order.HorizontalAlignment = System.Windows.HorizontalAlignment.Right; 
+                order.VerticalAlignment = System.Windows.VerticalAlignment.Bottom; 
+                order.Margin = new Thickness(0, 0, 128, 13); 
+                order.Tag = i; 
+                order.Click += delegate 
                 {
-                    int id = int.Parse(order.Tag.ToString()); // Преобразовываем ID
-                    dishs[id].sizes[dishs[id].activeSize].orders = (bool)order.IsChecked; // уменьшаем кол-во заказанных блюд
+                    int id = int.Parse(order.Tag.ToString()); 
+                    dishs[id].sizes[dishs[id].activeSize].orders = (bool)order.IsChecked; 
                 };
-                global.Children.Add(order); // добавляем в элемент Grid
+                global.Children.Add(order); 
 
-                parrent.Children.Add(global); // добавляем в элемент родителя
+                parrent.Children.Add(global); 
             }
         }
     }
